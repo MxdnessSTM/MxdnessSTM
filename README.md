@@ -13,5 +13,4 @@ Hardware QA Engineer / Embedded in training. I design small STM32 boards in KiCa
 ## Tools
 C · Python · CMake · KiCad · arm-none-eabi-gcc · Git · GitHub Actions
 
-## Contact
-danver207@gmail.com
+
